@@ -7,109 +7,120 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: D,Montserrat SemiBold,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: D,Montserrat SemiBold,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:02.62,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(210,1023,210,1013,0,180)\fad(130,100)}hi, my name is
-Dialogue: 1,0:00:00.90,0:00:02.62,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(184,1072,184,1064,0,120)\fad(60,100)}DIVYANSHI
-Dialogue: 1,0:00:01.56,0:00:02.62,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(230,1232,230,1222,0,180)\fad(130,100)}the exact same one
-Dialogue: 2,0:00:02.66,0:00:06.10,D,,0,0,0,,{\an7\fnGreat Vibes\fs144\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(98,1030,98,1020,0,180)\fad(130,100)}jisko aapne kuch time pehle
-Dialogue: 1,0:00:03.94,0:00:06.10,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(72,1072,72,1064,0,120)\fad(60,100)}10K FOLLOWERS
-Dialogue: 1,0:00:04.84,0:00:06.10,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(118,1232,118,1222,0,180)\fad(130,100)}complete karte dekha tha
-Dialogue: 1,0:00:06.14,0:00:07.36,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(172,1072,172,1064,0,120)\fad(60,100)}CELEBRATE
-Dialogue: 1,0:00:06.32,0:00:07.36,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(218,1232,218,1222,0,180)\fad(130,100)}karte hue dekha tha
-Dialogue: 2,0:00:07.38,0:00:09.80,D,,0,0,0,,{\an7\fnGreat Vibes\fs131\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(102,1038,102,1028,0,180)\fad(130,100)}usko laga ki life mein sab kuch
-Dialogue: 1,0:00:09.00,0:00:09.80,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(76,1072,76,1064,0,120)\fad(60,100)}PERFECT
-Dialogue: 1,0:00:09.24,0:00:09.80,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(122,1232,122,1222,0,180)\fad(130,100)}hone wala hai
-Dialogue: 2,0:00:09.82,0:00:10.82,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(386,1023,386,1013,0,180)\fad(130,100)}but at the
-Dialogue: 1,0:00:10.04,0:00:10.82,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(360,1072,360,1064,0,120)\fad(60,100)}EXACT
-Dialogue: 1,0:00:10.28,0:00:10.82,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(406,1232,406,1222,0,180)\fad(130,100)}moment,
-Dialogue: 2,0:00:10.84,0:00:12.86,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(144,1023,144,1013,0,180)\fad(130,100)}jab mere
-Dialogue: 1,0:00:11.32,0:00:12.86,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(118,1072,118,1064,0,120)\fad(60,100)}15K
-Dialogue: 1,0:00:11.84,0:00:12.86,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(164,1232,164,1222,0,180)\fad(130,100)}followers complete hue
-Dialogue: 2,0:00:12.90,0:00:14.30,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(305,1023,305,1013,0,180)\fad(130,100)}i lost my
-Dialogue: 1,0:00:13.36,0:00:14.30,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(279,1072,279,1064,0,120)\fad(60,100)}ACCOUNT.
-Dialogue: 1,0:00:13.94,0:00:14.30,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(325,1232,325,1222,0,180)\fad(130,100)}the reason?
-Dialogue: 2,0:00:14.34,0:00:16.36,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(212,1023,212,1013,0,180)\fad(130,100)}kyunki maine ek
-Dialogue: 1,0:00:14.90,0:00:16.36,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(186,1072,186,1064,0,120)\fad(60,100)}AUTOMATION
-Dialogue: 1,0:00:15.24,0:00:16.36,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(232,1232,232,1222,0,180)\fad(130,100)}tool use kar liya tha
-Dialogue: 2,0:00:16.38,0:00:18.34,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(156,1023,156,1013,0,180)\fad(130,100)}jiske backend team ki
-Dialogue: 1,0:00:17.54,0:00:18.34,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(130,1072,130,1064,0,120)\fad(60,100)}MISTAKE
-Dialogue: 1,0:00:17.74,0:00:18.34,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(176,1232,176,1222,0,180)\fad(130,100)}ki wajah se
-Dialogue: 2,0:00:18.36,0:00:19.36,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(322,1023,322,1013,0,180)\fad(130,100)}i lost my
-Dialogue: 1,0:00:19.00,0:00:19.36,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(296,1072,296,1064,0,120)\fad(60,100)}ACCOUNT
-Dialogue: 2,0:00:19.38,0:00:20.74,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(284,1023,284,1013,0,180)\fad(130,100)}jismein
-Dialogue: 1,0:00:19.72,0:00:20.74,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(258,1072,258,1064,0,120)\fad(60,100)}GALTI
-Dialogue: 1,0:00:19.92,0:00:20.74,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(304,1232,304,1222,0,180)\fad(130,100)}meri thi hi nahi
-Dialogue: 2,0:00:20.76,0:00:22.68,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(159,1023,159,1013,0,180)\fad(130,100)}ab woh account
-Dialogue: 1,0:00:21.04,0:00:22.68,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(133,1072,133,1064,0,120)\fad(60,100)}WAPAS
-Dialogue: 1,0:00:21.42,0:00:22.68,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(179,1232,179,1222,0,180)\fad(130,100)}aayega ya nahi aayega
-Dialogue: 2,0:00:22.70,0:00:24.12,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(217,1023,217,1013,0,180)\fad(130,100)}kab aayega, mujhe
-Dialogue: 1,0:00:23.40,0:00:24.12,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(191,1072,191,1064,0,120)\fad(60,100)}KUCH NAHI
-Dialogue: 1,0:00:23.84,0:00:24.12,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(237,1232,237,1222,0,180)\fad(130,100)}pata.
-Dialogue: 2,0:00:24.14,0:00:25.54,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(210,1023,210,1013,0,180)\fad(130,100)}isliye i have started
-Dialogue: 1,0:00:24.94,0:00:25.54,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(184,1072,184,1064,0,120)\fad(60,100)}REBUILDING
-Dialogue: 2,0:00:25.56,0:00:27.06,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(170,1023,170,1013,0,180)\fad(130,100)}aisa nahi hai ki mujhe
-Dialogue: 1,0:00:26.20,0:00:27.06,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(144,1072,144,1064,0,120)\fad(60,100)}BURA
-Dialogue: 1,0:00:26.44,0:00:27.06,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(190,1232,190,1222,0,180)\fad(130,100)}nahi lag raha
-Dialogue: 2,0:00:27.08,0:00:28.16,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(286,1023,286,1013,0,180)\fad(130,100)}ya main bahut
-Dialogue: 1,0:00:27.52,0:00:28.16,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(260,1072,260,1064,0,120)\fad(60,100)}STRONG
-Dialogue: 1,0:00:27.94,0:00:28.16,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(306,1232,306,1222,0,180)\fad(130,100)}hoon
-Dialogue: 2,0:00:28.18,0:00:29.94,D,,0,0,0,,{\an7\fnGreat Vibes\fs153\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(101,1025,101,1015,0,180)\fad(130,100)}it's just, you don't have an
-Dialogue: 1,0:00:29.60,0:00:29.94,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(75,1072,75,1064,0,120)\fad(60,100)}OPTION
-Dialogue: 2,0:00:29.96,0:00:31.38,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(97,1023,97,1013,0,180)\fad(130,100)}aur jab aapke paas option
-Dialogue: 1,0:00:30.80,0:00:31.38,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(71,1072,71,1064,0,120)\fad(60,100)}NAHI
-Dialogue: 1,0:00:31.06,0:00:31.38,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(117,1232,117,1222,0,180)\fad(130,100)}hota hai...
-Dialogue: 2,0:00:31.40,0:00:32.82,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(226,1023,226,1013,0,180)\fad(130,100)}kisko nahi pasand
-Dialogue: 1,0:00:32.16,0:00:32.82,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(200,1072,200,1064,0,120)\fad(60,100)}FAME
-Dialogue: 1,0:00:32.28,0:00:32.82,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(246,1232,246,1222,0,180)\fad(130,100)}lena?
-Dialogue: 2,0:00:32.84,0:00:34.68,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(102,1023,102,1013,0,180)\fad(130,100)}kisko nahi pasand ki uske
-Dialogue: 1,0:00:33.86,0:00:34.68,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(76,1072,76,1064,0,120)\fad(60,100)}FOLLOWERS
-Dialogue: 1,0:00:34.20,0:00:34.68,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(122,1232,122,1222,0,180)\fad(130,100)}ho?
-Dialogue: 2,0:00:34.70,0:00:36.62,D,,0,0,0,,{\an7\fnGreat Vibes\fs153\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(103,1025,103,1015,0,180)\fad(130,100)}kisko nahi pasand ki uska
-Dialogue: 1,0:00:35.74,0:00:36.62,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(77,1072,77,1064,0,120)\fad(60,100)}BUSINESS
-Dialogue: 1,0:00:36.00,0:00:36.62,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(123,1232,123,1222,0,180)\fad(130,100)}achha chale?
-Dialogue: 2,0:00:36.64,0:00:37.94,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(332,1023,332,1013,0,180)\fad(130,100)}i love
-Dialogue: 1,0:00:36.96,0:00:37.94,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(306,1072,306,1064,0,120)\fad(60,100)}EVERY
-Dialogue: 1,0:00:37.24,0:00:37.94,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(352,1232,352,1222,0,180)\fad(130,100)}single thing.
-Dialogue: 2,0:00:37.96,0:00:39.04,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(356,1023,356,1013,0,180)\fad(130,100)}you know,
-Dialogue: 1,0:00:38.16,0:00:39.04,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(330,1072,330,1064,0,120)\fad(60,100)}LIFE
-Dialogue: 1,0:00:38.62,0:00:39.04,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(376,1232,376,1222,0,180)\fad(130,100)}mein,
-Dialogue: 2,0:00:39.06,0:00:40.10,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(293,1023,293,1013,0,180)\fad(130,100)}jab aapko
-Dialogue: 1,0:00:39.60,0:00:40.10,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(267,1072,267,1064,0,120)\fad(60,100)}LAGTA HAI
-Dialogue: 1,0:00:39.98,0:00:40.10,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(313,1232,313,1222,0,180)\fad(130,100)}na,
-Dialogue: 2,0:00:40.12,0:00:41.54,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(175,1023,175,1013,0,180)\fad(130,100)}ki aapke saare
-Dialogue: 1,0:00:40.56,0:00:41.54,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(149,1072,149,1064,0,120)\fad(60,100)}SAPNE
-Dialogue: 1,0:00:40.86,0:00:41.54,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(195,1232,195,1222,0,180)\fad(130,100)}poore hone wale hain
-Dialogue: 2,0:00:41.56,0:00:42.68,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(386,1023,386,1013,0,180)\fad(130,100)}at that
-Dialogue: 1,0:00:41.80,0:00:42.68,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(360,1072,360,1064,0,120)\fad(60,100)}EXACT
-Dialogue: 1,0:00:42.14,0:00:42.68,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(406,1232,406,1222,0,180)\fad(130,100)}moment,
-Dialogue: 2,0:00:42.70,0:00:44.60,D,,0,0,0,,{\an7\fnGreat Vibes\fs144\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(101,1030,101,1020,0,180)\fad(130,100)}zindagi aapko wahan laake
-Dialogue: 1,0:00:43.92,0:00:44.60,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(75,1072,75,1064,0,120)\fad(60,100)}KHADA
-Dialogue: 1,0:00:44.18,0:00:44.60,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(121,1232,121,1222,0,180)\fad(130,100)}karti hai
-Dialogue: 2,0:00:44.62,0:00:46.64,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(165,1023,165,1013,0,180)\fad(130,100)}jahan se uthna bahut
-Dialogue: 1,0:00:46.06,0:00:46.64,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(139,1072,139,1064,0,120)\fad(60,100)}MUSHKIL
-Dialogue: 1,0:00:46.38,0:00:46.64,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(185,1232,185,1222,0,180)\fad(130,100)}hota hai.
-Dialogue: 2,0:00:46.66,0:00:49.32,D,,0,0,0,,{\an7\fnGreat Vibes\fs141\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(100,1032,100,1022,0,180)\fad(130,100)}lekin us exact moment par ye
-Dialogue: 1,0:00:48.68,0:00:49.32,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(74,1072,74,1064,0,120)\fad(60,100)}DECIDE
-Dialogue: 1,0:00:48.88,0:00:49.32,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(120,1232,120,1222,0,180)\fad(130,100)}hota hai
-Dialogue: 2,0:00:49.34,0:00:51.28,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(294,1023,294,1013,0,180)\fad(130,100)}ki aap ya toh
-Dialogue: 1,0:00:50.06,0:00:51.28,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(268,1072,268,1064,0,120)\fad(60,100)}UTH KE
-Dialogue: 1,0:00:50.40,0:00:51.28,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(314,1232,314,1222,0,180)\fad(130,100)}phir se ban jao
-Dialogue: 2,0:00:51.30,0:00:53.22,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(336,1023,336,1013,0,180)\fad(130,100)}aur usse aur
-Dialogue: 1,0:00:52.52,0:00:53.22,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(310,1072,310,1064,0,120)\fad(60,100)}UPAR
-Dialogue: 1,0:00:52.74,0:00:53.22,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(356,1232,356,1222,0,180)\fad(130,100)}chale jao
-Dialogue: 2,0:00:53.24,0:00:54.44,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(387,1023,387,1013,0,180)\fad(130,100)}ya phir
-Dialogue: 1,0:00:53.82,0:00:54.44,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(361,1072,361,1064,0,120)\fad(60,100)}WAHIN
-Dialogue: 1,0:00:54.14,0:00:54.44,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(407,1232,407,1222,0,180)\fad(130,100)}par raho
-Dialogue: 2,0:00:54.46,0:00:55.74,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(104,1023,104,1013,0,180)\fad(130,100)}jahan life ne aapko aake
-Dialogue: 1,0:00:55.48,0:00:55.74,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(78,1072,78,1064,0,120)\fad(60,100)}CHHODA.
-Dialogue: 1,0:00:55.76,0:00:56.66,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(210,1161,210,1151,0,180)\fad(130,100)}i don't know what...
-Dialogue: 2,0:00:56.68,0:00:58.42,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(166,1023,166,1013,0,180)\fad(130,100)}giving up is not in my
-Dialogue: 1,0:00:58.16,0:00:58.42,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(140,1072,140,1064,0,120)\fad(60,100)}BLOOD
-Dialogue: 2,0:00:58.44,0:01:00.12,D,,0,0,0,,{\an7\fnGreat Vibes\fs156\c&HFFFFFF&\bord1.5\3c&H000000&\3a&HB0&\blur2\shad3\4c&H000000&\4a&H55&\move(346,1023,346,1013,0,180)\fad(130,100)}i'll
-Dialogue: 1,0:00:58.60,0:01:00.12,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(320,1072,320,1064,0,120)\fad(60,100)}REBUILD
-Dialogue: 1,0:00:58.84,0:01:00.12,D,,0,0,0,,{\an7\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(366,1232,366,1222,0,180)\fad(130,100)}at any cost
-Dialogue: 2,0:01:00.14,0:01:02.24,D,,0,0,0,,{\an7\fnGreat Vibes\fs139\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(100,1034,100,1024,0,180)\fad(130,100)}so follow along, let's rebuild
-Dialogue: 1,0:01:01.36,0:01:02.24,D,,0,0,0,,{\an7\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(74,1072,74,1064,0,120)\fad(60,100)}AGAIN.
+Dialogue: 2,0:00:00.00,0:00:02.62,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}hi, my name is
+Dialogue: 1,0:00:00.90,0:00:02.62,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}DIVYANSHI
+Dialogue: 1,0:00:01.56,0:00:02.62,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}the exact same one
+Dialogue: 2,0:00:02.66,0:00:03.92,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1099,540,1089,0,180)\fad(130,100)}jisko aapne
+Dialogue: 1,0:00:03.10,0:00:03.92,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}kuch time pehle
+Dialogue: 1,0:00:03.94,0:00:05.18,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}10K
+Dialogue: 1,0:00:04.46,0:00:05.18,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}followers complete
+Dialogue: 2,0:00:05.20,0:00:06.12,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1099,540,1089,0,180)\fad(130,100)}karte hue dekha tha
+Dialogue: 1,0:00:06.14,0:00:07.36,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}CELEBRATE
+Dialogue: 1,0:00:06.32,0:00:07.36,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}karte hue dekha tha
+Dialogue: 2,0:00:07.38,0:00:08.38,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1099,540,1089,0,180)\fad(130,100)}usko lag raha tha
+Dialogue: 1,0:00:07.90,0:00:08.38,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}ki life mein
+Dialogue: 2,0:00:08.40,0:00:09.80,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}sab kuch toh
+Dialogue: 1,0:00:09.00,0:00:09.80,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}PERFECT
+Dialogue: 1,0:00:09.24,0:00:09.80,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}hone wala hai
+Dialogue: 2,0:00:09.82,0:00:10.82,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}but at the
+Dialogue: 1,0:00:10.04,0:00:10.82,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}EXACT
+Dialogue: 1,0:00:10.28,0:00:10.82,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}moment,
+Dialogue: 2,0:00:10.84,0:00:12.86,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}jab mere
+Dialogue: 1,0:00:11.32,0:00:12.86,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}15K
+Dialogue: 1,0:00:11.84,0:00:12.86,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}followers complete hue
+Dialogue: 2,0:00:12.90,0:00:14.30,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}i lost my
+Dialogue: 1,0:00:13.36,0:00:14.30,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}ACCOUNT.
+Dialogue: 1,0:00:13.94,0:00:14.30,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}the reason?
+Dialogue: 2,0:00:14.34,0:00:16.36,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}kyunki maine ek
+Dialogue: 1,0:00:14.90,0:00:16.36,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}AUTOMATION
+Dialogue: 1,0:00:15.24,0:00:16.36,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}tool use kar liya
+Dialogue: 2,0:00:16.38,0:00:18.34,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}jiske backend team ki
+Dialogue: 1,0:00:17.54,0:00:18.34,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}MISTAKE
+Dialogue: 1,0:00:17.74,0:00:18.34,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}ki wajah se
+Dialogue: 2,0:00:18.36,0:00:19.36,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}i lost my
+Dialogue: 1,0:00:19.00,0:00:19.36,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}ACCOUNT
+Dialogue: 2,0:00:19.38,0:00:20.74,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}jismein
+Dialogue: 1,0:00:19.72,0:00:20.74,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}GALTI
+Dialogue: 1,0:00:19.92,0:00:20.74,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}meri thi hi nahi
+Dialogue: 2,0:00:20.76,0:00:22.68,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}ab woh account
+Dialogue: 1,0:00:21.04,0:00:22.68,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}WAPAS
+Dialogue: 1,0:00:21.42,0:00:22.68,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}aayega ya nahi?
+Dialogue: 2,0:00:22.70,0:00:24.12,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}kab aayega, mujhe kuch
+Dialogue: 1,0:00:23.62,0:00:24.12,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}NAHI
+Dialogue: 1,0:00:23.84,0:00:24.12,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}pata.
+Dialogue: 2,0:00:24.14,0:00:25.54,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}isliye i have started
+Dialogue: 1,0:00:24.94,0:00:25.54,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}REBUILDING
+Dialogue: 2,0:00:25.56,0:00:26.18,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1099,540,1089,0,180)\fad(130,100)}aisa nahi hai
+Dialogue: 1,0:00:25.96,0:00:26.18,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}ki mujhe
+Dialogue: 1,0:00:26.20,0:00:27.06,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}BURA
+Dialogue: 1,0:00:26.44,0:00:27.06,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}nahi lag raha
+Dialogue: 2,0:00:27.08,0:00:28.16,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}ya main bahut
+Dialogue: 1,0:00:27.52,0:00:28.16,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}STRONG
+Dialogue: 1,0:00:27.94,0:00:28.16,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}hoon
+Dialogue: 2,0:00:28.18,0:00:28.84,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1099,540,1089,0,180)\fad(130,100)}it's just,
+Dialogue: 2,0:00:28.86,0:00:29.94,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}you don't have an
+Dialogue: 1,0:00:29.60,0:00:29.94,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}OPTION
+Dialogue: 2,0:00:29.96,0:00:31.38,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1099,540,1089,0,180)\fad(130,100)}aur jab aapke paas
+Dialogue: 1,0:00:30.50,0:00:31.38,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}option nahi hota
+Dialogue: 2,0:00:31.40,0:00:32.82,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}kisko nahi pasand
+Dialogue: 1,0:00:32.16,0:00:32.82,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}FAME
+Dialogue: 1,0:00:32.28,0:00:32.82,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}lena?
+Dialogue: 2,0:00:32.84,0:00:34.68,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1338,540,1328,0,180)\fad(130,100)}kisko nahi pasand
+Dialogue: 1,0:00:33.86,0:00:34.68,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1387,540,1379,0,120)\fad(60,100)}FOLLOWERS
+Dialogue: 1,0:00:34.20,0:00:34.68,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1547,540,1537,0,180)\fad(130,100)}ho?
+Dialogue: 2,0:00:34.70,0:00:36.62,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1338,540,1328,0,180)\fad(130,100)}kisko nahi pasand
+Dialogue: 1,0:00:35.74,0:00:36.62,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1387,540,1379,0,120)\fad(60,100)}BUSINESS
+Dialogue: 1,0:00:36.00,0:00:36.62,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1547,540,1537,0,180)\fad(130,100)}achha chale?
+Dialogue: 2,0:00:36.64,0:00:37.94,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1338,540,1328,0,180)\fad(130,100)}i love
+Dialogue: 1,0:00:36.96,0:00:37.94,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1387,540,1379,0,120)\fad(60,100)}EVERY
+Dialogue: 1,0:00:37.24,0:00:37.94,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1547,540,1537,0,180)\fad(130,100)}single thing.
+Dialogue: 2,0:00:37.96,0:00:39.04,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}you know,
+Dialogue: 1,0:00:38.16,0:00:39.04,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}LIFE
+Dialogue: 1,0:00:38.62,0:00:39.04,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}mein,
+Dialogue: 2,0:00:39.06,0:00:40.10,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}jab aapko
+Dialogue: 1,0:00:39.60,0:00:40.10,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}LAGTA
+Dialogue: 1,0:00:39.92,0:00:40.10,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}hai na,
+Dialogue: 2,0:00:40.12,0:00:41.54,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}ki aapke saare
+Dialogue: 1,0:00:40.56,0:00:41.54,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}SAPNE
+Dialogue: 1,0:00:40.86,0:00:41.54,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}poore hone wale
+Dialogue: 2,0:00:41.56,0:00:42.68,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}at that
+Dialogue: 1,0:00:41.80,0:00:42.68,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}EXACT
+Dialogue: 1,0:00:42.14,0:00:42.68,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}moment,
+Dialogue: 2,0:00:42.70,0:00:44.60,D,,0,0,0,,{\an8\fnGreat Vibes\fs149\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1028,540,1018,0,180)\fad(130,100)}zindagi aapko wahan laake
+Dialogue: 1,0:00:43.92,0:00:44.60,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}KHADA
+Dialogue: 1,0:00:44.18,0:00:44.60,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}karti hai
+Dialogue: 2,0:00:44.62,0:00:46.64,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}jahan se uthna bahut
+Dialogue: 1,0:00:46.06,0:00:46.64,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}MUSHKIL
+Dialogue: 1,0:00:46.38,0:00:46.64,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}hota hai.
+Dialogue: 2,0:00:46.66,0:00:48.48,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}lekin us
+Dialogue: 1,0:00:47.08,0:00:48.48,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}EXACT
+Dialogue: 1,0:00:47.52,0:00:48.48,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}moment par
+Dialogue: 2,0:00:48.50,0:00:49.32,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}ye
+Dialogue: 1,0:00:48.68,0:00:49.32,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}DECIDE
+Dialogue: 1,0:00:48.88,0:00:49.32,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}hota hai
+Dialogue: 2,0:00:49.34,0:00:50.76,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}ki aap ya toh
+Dialogue: 1,0:00:50.06,0:00:50.76,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}UTH
+Dialogue: 1,0:00:50.20,0:00:50.76,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}ke phir se
+Dialogue: 2,0:00:50.78,0:00:51.28,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1099,540,1089,0,180)\fad(130,100)}ban jao,
+Dialogue: 2,0:00:51.30,0:00:53.22,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}aur usse aur
+Dialogue: 1,0:00:52.52,0:00:53.22,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}UPAR
+Dialogue: 1,0:00:52.74,0:00:53.22,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}chale jao
+Dialogue: 2,0:00:53.24,0:00:54.44,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}ya phir
+Dialogue: 1,0:00:53.82,0:00:54.44,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}WAHIN
+Dialogue: 1,0:00:54.14,0:00:54.44,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1232,540,1222,0,180)\fad(130,100)}par raho
+Dialogue: 2,0:00:54.46,0:00:55.74,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}jahan life ne aapko
+Dialogue: 1,0:00:55.48,0:00:55.74,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}CHHODA.
+Dialogue: 2,0:00:55.76,0:00:56.66,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1414,540,1404,0,180)\fad(130,100)}i don't know what...
+Dialogue: 2,0:00:56.68,0:00:57.70,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1414,540,1404,0,180)\fad(130,100)}giving up is
+Dialogue: 2,0:00:57.72,0:00:58.42,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1338,540,1328,0,180)\fad(130,100)}not in my
+Dialogue: 1,0:00:58.16,0:00:58.42,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1387,540,1379,0,120)\fad(60,100)}BLOOD
+Dialogue: 2,0:00:58.44,0:01:00.12,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1338,540,1328,0,180)\fad(130,100)}i'll
+Dialogue: 1,0:00:58.60,0:01:00.12,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1387,540,1379,0,120)\fad(60,100)}REBUILD
+Dialogue: 1,0:00:58.84,0:01:00.12,D,,0,0,0,,{\an8\fnMontserrat SemiBold\fs81\c&HFFFFFF&\bord1\3a&HFF&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1547,540,1537,0,180)\fad(130,100)}at any cost
+Dialogue: 2,0:01:00.14,0:01:00.76,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord1.5\3c&H000000&\3a&HA0&\blur2\shad3\4c&H000000&\4a&H55&\move(540,1414,540,1404,0,180)\fad(130,100)}so follow along,
+Dialogue: 2,0:01:00.78,0:01:02.24,D,,0,0,0,,{\an8\fnGreat Vibes\fs156\c&HCDB4FF&\bord2\3c&H000000&\3a&H70&\blur3\shad3\4c&H000000&\4a&H55&\move(540,1023,540,1013,0,180)\fad(130,100)}let's rebuild
+Dialogue: 1,0:01:01.36,0:01:02.24,D,,0,0,0,,{\an8\fnAnton\fs194\fscx115\c&H1FD2FF&\bord0\shad5\4c&H1A1A1A&\4a&H00&\fax-0.08\move(540,1072,540,1064,0,120)\fad(60,100)}AGAIN.
